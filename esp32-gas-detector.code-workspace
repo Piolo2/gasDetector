@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "esp32-gas-detector",
+			"path": "../../../../esp32-gas-detector"
+		}
+	],
+	"settings": {}
+}
